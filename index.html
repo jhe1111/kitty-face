@@ -1,0 +1,270 @@
+<html>
+
+    <style>
+
+        /* width */
+        ::-webkit-scrollbar {
+        width: 15px;
+        border-radius: 10px;
+        }
+
+        /* Track */
+        ::-webkit-scrollbar-track {
+        box-shadow: inset 0 0 5px grey; 
+        border-radius: 10px;
+        }
+        
+        /* Handle */
+        ::-webkit-scrollbar-thumb {
+        background: grey; 
+        border-radius: 10px;
+        }
+
+        /* Handle on hover */
+        ::-webkit-scrollbar-thumb:hover {
+        background: magenta; 
+        }
+
+        * {
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+            text-align: center;
+            list-style: none;
+            }
+
+       img {
+            width:100%;
+            min-height:100%;
+            object-fit:fill;
+        }      
+/* 
+        #HK:hover {
+            filter: hue-rotate(360deg);
+            transition: 3s;
+            z-index:10;
+        } */
+
+        .page-wrapper {
+        padding: 5rem;
+        width: 100vw;
+        height: 100vh;
+        display: flex;
+        flex-direction: row;
+        flex-shrink: 0;
+        justify-content: center;
+        overflow-y: hidden;
+        overflow-x: hidden;
+        scroll-bar: hidden;
+        }
+             
+        .top-left {
+            position: absolute;
+            top:0;
+            left:0;
+            width:50vw;
+            height:50vh;
+            background-color:none;
+            border-style: solid;
+            border-color:blue;
+            border-width:1px;
+            display: flex;
+            flex-direction: column;
+            overflow-y: scroll;
+            overflow-x: hidden;
+        }
+
+        .top-right{
+            position: absolute;
+            top:0;
+            right:0;
+            width:50vw;
+            height:50vh;
+            background-color:none;
+            border-style: solid;
+            border-color:blue;
+            border-width:1px;
+            display: flex;
+            flex-direction: column;
+            overflow-y: scroll;
+            overflow-x: hidden;
+        }
+
+        .left{
+            position: absolute;
+            top:50vh;
+            left:0;
+            width:25vw;
+            height:50vh;
+            display:flex;
+            flex-direction: column;
+            overflow-y: scroll;
+            overflow-x: hidden;
+            z-index:20;
+            justify-content: flex-start;
+            background-color:none;
+        }
+
+        .right{
+                    position: absolute;
+                    top:50vh;
+                    right:0;
+                    width:25vw;
+                    height:50vh;
+                    display:flex;
+                    flex-direction: column;
+                    overflow-y: scroll;
+                    overflow-x: hidden;
+                    z-index:20;
+                    justify-content: flex-start;
+                    background-color:none;
+                }
+
+        .eyes{
+            transform: translate(-50%, 0%);
+            position:absolute;
+            top:50vh;
+            left:50vw;
+            width: 50vw;
+            height: 15vh;
+            display: flex;
+            flex-direction: column;
+            overflow-y: scroll;
+            overflow-x: hidden;
+            z-index:20;
+            justify-content: flex-start;
+            background-color:none;
+        }
+
+        .nose{
+            transform: translate(-50%, 0%);
+            position:absolute;
+            top:65vh;
+            left:50vw;
+            width: 50vw;
+            height: 7.5vh;
+            display: flex;
+            flex-direction: column;
+            overflow-y: scroll;
+            overflow-x: hidden;
+            z-index:20;
+            justify-content: flex-start;
+            align-items: center;
+            background-color: none;
+        }    
+
+        .nose img{
+            width: auto;
+        }
+
+
+        .mouth {
+            transform: translate(-50%, 0%);
+            position:absolute;
+            top:72.5vh;
+            left:50vw;
+            width: 50vw;
+            height:7.5vh;
+            display: flex;
+            flex-direction: column;
+            overflow-y: scroll;
+            overflow-x: hidden;
+             justify-content: flex-start;
+             align-items: center;
+            z-index:20;
+            background-color:none; 
+        }  
+
+        .mouth img{
+            max-width: 20vw;
+        }
+
+        .bottom {
+            transform: translate(-50%, 0%);
+            position:absolute;
+            top:80vh;
+            left:50vw;
+            width: 50vw;
+            height:20vh;
+            display: flex;
+            flex-direction: column;
+            overflow-y: scroll;
+            overflow-x: hidden;
+             justify-content: flex-start;
+            z-index:20;
+            background-color:none; 
+        }  
+
+         .bottom img{
+            max-width: 100%;
+        }
+
+
+    </style>
+
+
+<div class="page-wrapper">
+    <body>
+
+        <!-- <img id="HK" src="HK.png" width="100%" height="100%"> -->
+
+        <div class="top-left">
+                <img src="top-left.png">
+                <img src="top-left/top-left1.jpg">
+                <img src="top-left/top-left2.jpg">
+                <img src="top-left/top-left3.png">
+        </div>
+
+         <div class="top-right">
+                <img src="top-right.png">
+                <img src="top-right/top-right1.jpg">
+                <img src="top-right/top-right2.jpg">
+                <img src="top-right/top-right3.png">
+                <img src="top-right/top-right4.jpg">
+                <img src="top-right/top-right5.png">
+                <img src="top-right/top-right6.jpg">
+        </div>
+
+         <div class="left">
+                <img src="bottom-left.png">
+                <img src="bottom-left.png">
+                <img src="bottom-left/left1.jpg">
+        </div>
+
+           <div class="right">
+                <img src="bottom-right.png">
+                <img src="bottom-right/right1.jpg">
+                <img src="bottom-right/right2.jpg">
+        </div>
+
+        <div class="eyes">
+            <img src="eyes.png">    
+            <img src="eyes/eyes1.jpg">
+            <img src="eyes/eyes2.jpg">
+            <img src="eyes/eyes3.png">
+            <img src="eyes/eyes4.jpg">
+         </div>
+
+        <div class="nose">
+                   <img src="nose.png">
+                   <img src="nose/nose1.jpg">
+                   <img src="nose/nose2.jpg">
+                   <img src="nose/nose3.jpg">
+                   <img src="nose/nose4.png">
+                   <img src="nose/nose5.jpg">
+         </div>
+
+         <div class="mouth">
+            <img src="mouth.png">
+            <img src="mouth/mouth1.jpg">
+         </div>
+
+         <div class="bottom">
+            <img src="bottom.png">
+            <img src="bottom/bottom1.jpg">
+         </div>
+
+    </body>
+</div>
+
+    </html>
